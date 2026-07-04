@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "511158928110",
+    "project_id": "peer-pay-91361",
+    "storage_bucket": "peer-pay-91361.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511158928110:android:d5cea7d4eb37b2efe1a9ff",
+        "android_client_info": {
+          "package_name": "com.peerpay.peerpayApp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7jqttqnXDVWqMKY_A6PJjVoSiry0G79Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
